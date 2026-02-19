@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Stock Tracker",
+    "slug": "stock-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTabletMode": true
+    },
+    "android": {
+      "package": "com.stocktracker.app"
+    },
+    "web": {}
+  }
+}
